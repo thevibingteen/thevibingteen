@@ -11,7 +11,7 @@
 </h1>
 
 <h3 align="center">
-  <i><b>Full-Stack Developer • Cloud & AI Enthusiast</b></i>
+  <i><b>Software Engineer • Java & Full-Stack</b></i>
 </h3>
 
 <p align="center">
@@ -25,423 +25,193 @@
 
 ## 🚀 <b><i>About Me</i></b>
 
-- 🎓 Final-year <b>B.Tech Computer Science & Engineering</b> student at <b>GLA University, Mathura</b>
-- 📚 Currently in my <b>7th semester</b>, graduating in <b>2027</b>
-- 💻 Interested in <b>Full-Stack Development, Software Engineering, Cloud, DevOps and Generative AI</b>
-- 🧑‍💻 Fresher actively looking for <b>internship and entry-level software development opportunities</b>
-- 🛠️ Building practical applications with <b>Java, Python, JavaScript, TypeScript, React, Node.js, Express.js, MongoDB and SQL</b>
-- ☁️ Exploring <b>AWS, Google Cloud, Oracle Cloud, Docker, CI/CD, Microservices and DevOps</b>
-- 🤖 Interested in <b>Generative AI and Prompt Engineering</b>
-- 🧠 I use AI tools such as <b>ChatGPT, Claude and Gemini</b> for development, debugging, research, problem-solving and learning
-- 🐧 Comfortable working with <b>Linux</b>
-- 🔐 Exploring <b>Cybersecurity and security-conscious software development</b>
-- 🏆 Participated in multiple <b>hackathons and college activities</b>
-- 🌱 Constantly learning new technologies and experimenting with new tools
-- 📍 Based in <b>Mathura, Uttar Pradesh, India</b>
-
-
----
-
-## 🎯 <b><i>What I'm Looking For</i></b>
-
-I'm currently open to:
-
-- Software Engineering Internships
-- Software Development Internships
-- Full-Stack Development Internships
-- Frontend Development Internships
-- Backend Development Internships
-- Entry-Level Software Developer roles
-- Graduate Software Engineer opportunities
-
-### Areas I'm Interested In
-
-<b>Full-Stack Development • Software Engineering • Cloud • AI/GenAI • DevOps</b>
+- 🎓 Final-year <b>B.Tech Computer Science & Engineering</b> student at <b>GLA University, Mathura</b> (Class of 2027)
+- 💻 Hands-on experience with <b>Java, Spring Boot, React.js, Node.js, REST APIs, SQL, AWS, Docker and CI/CD</b>
+- 🔐 Built the backend, security and cloud deployment of <b>FileSphere</b>, a secure file platform
+- 🤖 Developed <b>CareerPath AI</b> with Google Gemini
+- 📱 Revived a <b>Flutter Android app</b> with automated build pipelines
+- 🎯 Seeking <b>Software Engineer</b> and <b>Software Developer</b> roles
+- 📍 Gorakhpur, Uttar Pradesh, India
 
 ---
 
 ## 🧠 <b><i>Technical Skills</i></b>
 
-### 👨‍💻 Programming Languages
+### 👨‍💻 Languages
 
-<p>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
-  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C"/>
-</p>
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript_%28ES6%2B%29-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
-### 🌐 Frontend Development
+### ⚙️ Backend
 
-<p>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"/>
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/>
-  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS"/>
-  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite"/>
-</p>
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white)
+![Spring Data JPA](https://img.shields.io/badge/Spring_Data_JPA-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
+![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+![RESTful APIs](https://img.shields.io/badge/RESTful_APIs-02569B?style=for-the-badge)
+![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
+![OAuth 2.0 PKCE](https://img.shields.io/badge/OAuth_2.0_%28PKCE%29-EB5424?style=for-the-badge)
+![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
 
-### ⚙️ Backend Development
+### 🌐 Frontend & Mobile
 
-<p>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js"/>
-  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express.js"/>
-  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot"/>
-  <img src="https://img.shields.io/badge/REST_APIs-02569B?style=for-the-badge" alt="REST APIs"/>
-  <img src="https://img.shields.io/badge/Microservices-222222?style=for-the-badge" alt="Microservices"/>
-</p>
+![React.js](https://img.shields.io/badge/React.js-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![Responsive Web Design](https://img.shields.io/badge/Responsive_Web_Design-5C2D91?style=for-the-badge)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
 
 ### 🗄️ Databases
 
-<p>
-  <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB"/>
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge" alt="SQL"/>
-</p>
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
+![Mongoose](https://img.shields.io/badge/Mongoose-880000?style=for-the-badge&logo=mongoose&logoColor=white)
 
-### ☁️ Cloud & Infrastructure
+### ☁️ DevOps & Cloud
 
-<p>
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS"/>
-  <img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Google Cloud"/>
-  <img src="https://img.shields.io/badge/Oracle_Cloud-F80000?style=for-the-badge&logo=oracle&logoColor=white" alt="Oracle Cloud"/>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
-</p>
+![GitHub Actions](https://img.shields.io/badge/CI%2FCD_%28GitHub_Actions%29-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Docker Compose](https://img.shields.io/badge/Docker_Compose-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Gradle](https://img.shields.io/badge/Gradle-02303A?style=for-the-badge&logo=gradle&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS_%28S3%2C_IAM%29-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![Railway](https://img.shields.io/badge/Railway-0B0D0E?style=for-the-badge&logo=railway&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-### 🔧 DevOps & Developer Tools
+### 🧪 Testing
 
-<p>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman"/>
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux"/>
-  <img src="https://img.shields.io/badge/CI%2FCD-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="CI/CD"/>
-  <img src="https://img.shields.io/badge/DevOps-326CE5?style=for-the-badge" alt="DevOps"/>
-</p>
+![JUnit 5](https://img.shields.io/badge/JUnit_5-25A162?style=for-the-badge&logo=junit5&logoColor=white)
+![Mockito](https://img.shields.io/badge/Mockito-78A641?style=for-the-badge)
+![Spring MockMvc](https://img.shields.io/badge/Spring_MockMvc-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
+![Flutter Test](https://img.shields.io/badge/Flutter_Test-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![Node.js Test Runner](https://img.shields.io/badge/Node.js_Test_Runner-339933?style=for-the-badge&logo=node.js&logoColor=white)
+![Unit and Integration Testing](https://img.shields.io/badge/Unit_%26_Integration_Testing-444444?style=for-the-badge)
 
-### 🎨 Portfolio / Interactive Web Technologies
+### 🤖 AI
 
-<p>
-  <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white" alt="Vue.js"/>
-  <img src="https://img.shields.io/badge/GSAP-88CE02?style=for-the-badge&logo=greensock&logoColor=black" alt="GSAP"/>
-  <img src="https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white" alt="Three.js"/>
-  <img src="https://img.shields.io/badge/PWA-5A0FC8?style=for-the-badge&logo=pwa&logoColor=white" alt="PWA"/>
-</p>
+![Generative AI](https://img.shields.io/badge/Generative_AI-412991?style=for-the-badge)
+![Google Gemini API](https://img.shields.io/badge/Google_Gemini_API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
+![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-5C2D91?style=for-the-badge)
+![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white)
 
-### 🤖 AI / Generative AI
+### 🧩 Computer Science
 
-<p>
-  <img src="https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini"/>
-  <img src="https://img.shields.io/badge/Generative_AI-412991?style=for-the-badge" alt="Generative AI"/>
-  <img src="https://img.shields.io/badge/Prompt_Engineering-5C2D91?style=for-the-badge" alt="Prompt Engineering"/>
-  <img src="https://img.shields.io/badge/AI--Assisted_Development-111111?style=for-the-badge" alt="AI Assisted Development"/>
-</p>
+Data Structures & Algorithms • Object-Oriented Programming • DBMS • Operating Systems • Computer Networks • Design Patterns
 
 ---
 
-## 🧩 <b><i>Core Computer Science</i></b>
+## 🚀 <b><i>Featured Projects</i></b>
 
-- Data Structures & Algorithms
-- Object-Oriented Programming
-- Database Management Systems
-- Operating Systems
-- Computer Networks
-- Software Development Fundamentals
+### 🔐 FileSphere: Secure Cloud File Platform
 
----
+<b>Team of 5 • 2026</b> · My part: backend, security and cloud deployment
 
-## 🔐 <b><i>Cybersecurity Interest</i></b>
+- Built the Spring Boot backend with 60+ REST APIs, MySQL metadata and AWS S3 or AES-256-GCM encrypted file storage
+- Secured the APIs with JWT, BCrypt and role-based access control, and verified file integrity with SHA-256
+- Implemented resumable multipart uploads up to 5 GB using presigned S3 URLs, with pause, resume and recovery
+- Designed behaviour-based ransomware detection over a 5-minute window, with account lockdown and checkpoint restore
+- Deployed on Railway and Vercel with least-privilege AWS IAM, a TLS-only S3 policy and a Docker CI pipeline running 200+ tests
 
-I'm also interested in cybersecurity and security-conscious software
-development.
+**Stack:** Java 17 • Spring Boot • Spring Security • MySQL • AWS S3 • Docker • GitHub Actions
 
-Areas I explore include:
-
-- Linux
-- Web security fundamentals
-- Authentication and authorization concepts
-- Vulnerability awareness
-- Responsible security testing
-- Secure development practices
-
-> Cybersecurity is an area I actively explore alongside my primary focus
-> on software development.
+[![GitHub Repo](https://img.shields.io/badge/GitHub_Repo-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/thevibingteen/FileSphere)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-0d1117?style=for-the-badge&logo=vercel&logoColor=white)](https://filesphere-web.vercel.app/)
 
 ---
 
-# 🚀 <b><i>Featured Projects</i></b>
+### 🤖 CareerPath AI: Career Planning & Skill-Gap Platform
 
-## ⚖️ Samvidhan AI
+<b>2025 – 2026</b>
 
-<b>Bilingual Hindi-English LegalTech platform exploring AI-assisted access
-to legal information.</b>
+- Designed a weighted 5-factor matching engine with skill-gap analysis and 12-week roadmaps that also works without AI
+- Integrated Google Gemini through rate-limited serverless APIs with structured JSON output and local fallback
+- Hardened the app with CSP and HSTS security headers and prompt-injection defences, and added automated tests
 
-### Highlights
+**Stack:** JavaScript (ES6+) • Google Gemini API • Vercel Serverless Functions
 
-- AI-assisted legal consultation
-- Hindi and English support
-- Voice assistance
-- Image and PDF document analysis
-- Consultation history
-- Lawyer and client workflows
-- Administrative management
-- JWT authentication
-- Password hashing with bcryptjs
-
-**Stack:** HTML5 • CSS3 • JavaScript • Node.js • Express.js • MongoDB • Mongoose • JWT • bcryptjs • Gemini API integration
-
-[![GitHub Repo](https://img.shields.io/badge/GitHub_Repo-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/thevibingteen/Samvidhan-AI)
-
----
-
-## 🚍 TransitOps AI
-
-<b>Smart transport and fleet-operations platform built for the Odoo Hackathon 2026.</b>
-
-### Highlights
-
-- Fleet and vehicle management
-- Driver management
-- Trip and dispatch workflows
-- Maintenance tracking
-- Fuel and expense management
-- Operational dashboards
-- AI copilot functionality
-- Validation and business rules
-- SSE / realtime-oriented architecture
-- Production-oriented PostgreSQL schema
-
-**Stack:** JavaScript • Node.js • REST APIs • PostgreSQL • Supabase-oriented architecture • Gemini intelligence service
-
-[![GitHub Repo](https://img.shields.io/badge/GitHub_Repo-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/thevibingteen/TransitOps-Odoo-Hackathon-2026)
-
----
-
-## 🤖 CareerPath AI
-
-<b>AI-powered career advisor built around personalized career guidance.</b>
-
-### Highlights
-
-- Personalized career recommendations
-- Career matching
-- Skill-gap analysis
-- 12-week learning roadmap
-- Profile analysis
-- PDF export/share functionality
-- Responsive interface
-- AI fallback/demo behaviour
-
-**Stack:** HTML5 • CSS3 • JavaScript • Tailwind CSS • Google Gemini API • Vercel Serverless Functions • Chart.js
-
-[![Live Demo](https://img.shields.io/badge/Live_Demo-0d1117?style=for-the-badge&logo=vercel&logoColor=white)](https://carrer-advisor.vercel.app/)
 [![GitHub Repo](https://img.shields.io/badge/GitHub_Repo-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/thevibingteen/Career-Path-AI)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-0d1117?style=for-the-badge&logo=vercel&logoColor=white)](https://carrer-advisor.vercel.app/)
 
 ---
 
-## 🏦 GLA Bank
+### 🎵 BlackHole: Open-Source Flutter Music App
 
-<b>MERN-stack online banking system with authentication, financial operations and administrative transaction workflows.</b>
+<b>Community Fork • 2026</b>
 
-### Team
+- Revived a legacy app by upgrading the Android toolchain to Gradle 8.14 and repairing streaming and lyrics integrations
+- Added Spotify sign-in with OAuth 2.0 PKCE and hardened storage permissions, deep links and archive handling
+- Built GitHub Actions CI/CD for static analysis, 350 automated tests and tag-triggered signed APK releases
 
-Ketan Singh • Ankit Kumar • Suraj Singh
+**Stack:** Flutter • Dart • Android • Gradle • GitHub Actions
 
-### Highlights
+[![GitHub Repo](https://img.shields.io/badge/GitHub_Repo-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/thevibingteen/BlackHole/tree/maintenance/build-compatibility-upgrade)
 
-- JWT authentication
-- Role-based Admin/User access
-- Deposits and withdrawals
-- Fund transfers
-- Transaction history
-- Timestamped transaction records
-- Administrative transaction approval
-- Account/profile management
-- Secure password hashing
+---
 
-**Stack:** React.js • Node.js • Express.js • TypeScript • MongoDB • Mongoose • JWT • bcrypt • Tailwind CSS
+### 🏦 GLA Bank: Online Banking System
+
+<b>Team of 3 • 2025</b> · Ketan Singh • Ankit Kumar • Suraj Singh
+
+- Developed backend APIs for fund transfers and transaction history with role-based access and admin approval
+
+**Stack:** React.js • Node.js • Express.js • TypeScript • MongoDB • JWT
 
 [![GitHub Repo](https://img.shields.io/badge/GitHub_Repo-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/thevibingteen/GLA-Bank)
 
 ---
 
-## 🚨 Women Safety Voice Assistant
+<details>
+<summary><b>More projects</b></summary>
 
-<b>Android emergency-assistance application designed for fast, hands-free emergency support.</b>
+- [<b>TransitOps AI</b>](https://github.com/thevibingteen/TransitOps-Odoo-Hackathon-2026): smart transport and fleet-operations platform built for Odoo Hackathon 2026
+- [<b>Samvidhan AI</b>](https://github.com/thevibingteen/Samvidhan-AI): bilingual Hindi-English LegalTech platform for AI-assisted access to legal information
+- [<b>Women Safety Voice Assistant</b>](https://github.com/thevibingteen/WOMEN_SAFETY_ASSISTANT): Android emergency-assistance app, built with Anubhav Singh, Vansh Gupta and Saumitra Mishra
+- [<b>Meta Front-End Capstone</b>](https://github.com/thevibingteen/meta-frontend-capstone): restaurant table booking app ([live demo](https://meta-frontend-capstone-red.vercel.app/))
+- <b>Portfolio Website</b>: scroll-driven 3D portfolio built with Vue 3, Three.js and GSAP
 
-### Team
-
-Anubhav Singh • Vansh Gupta • Suraj Singh • Saumitra Mishra
-
-### Highlights
-
-- SOS emergency calling
-- Emergency SMS alerts
-- Live GPS location sharing
-- Trusted contact management
-- Quick emergency actions
-- Voice-command support
-- Google Assistant integration
-
-**Stack:** Kotlin • Java • Android • Google Location Services • SMS Manager API • Call Intent API • Google Assistant
-
-[![GitHub Repo](https://img.shields.io/badge/GitHub_Repo-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/thevibingteen/WOMEN_SAFETY_ASSISTANT)
+</details>
 
 ---
 
-## 🎨 Meta Front-End Capstone
+## 📚 <b><i>Technical Training</i></b>
 
-<b>Responsive restaurant reservation web application developed as part of the Meta Front-End Developer Professional Certificate.</b>
+**Cognizant Digital Nurture 5.0: Java Full Stack Engineering** (2026)<br>
+Spring Boot REST, Spring Data JPA, Spring Cloud Microservices, JUnit, Mockito, PL/SQL and React
 
-### Highlights
-
-- Responsive UI
-- Component-based architecture
-- Form validation
-- Accessibility-focused implementation
-- React state management
-- Unit testing
-- End-to-end testing
-- SEO and Open Graph configuration
-
-**Stack:** React • TypeScript • JavaScript • HTML5 • CSS3 • Formik • Yup • Vitest • React Testing Library • Cypress • Vite
-
-[![Live Demo](https://img.shields.io/badge/Live_Demo-0d1117?style=for-the-badge&logo=vercel&logoColor=white)](https://meta-frontend-capstone-red.vercel.app/)
-[![GitHub Repo](https://img.shields.io/badge/GitHub_Repo-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/thevibingteen/meta-frontend-capstone)
-
----
-
-# 🖥️ <b><i>My Portfolio Website</i></b>
-
-<b>Interactive personal developer portfolio built as a scroll-driven web experience combining modern frontend engineering with 3D graphics and animation.</b>
-
-### Highlights
-
-- Interactive 3D developer scene
-- Scroll-driven animation choreography
-- Three.js-powered visual experiences
-- GSAP / ScrollTrigger animations
-- Animated developer Journey timeline
-- Interactive programming-code robot scene
-- Dynamic project showcase
-- Project detail pages
-- Certificate gallery and fullscreen viewing
-- Responsive design
-- PWA support
-- SEO and Open Graph metadata
-- Privacy Policy, Terms of Use, Copyright and Disclaimer pages
-
-**Stack:** Vue 3 • Vite • JavaScript • Tailwind CSS • GSAP • ScrollTrigger • Three.js • Vue Router • Lucide • PWA
+**Meta Front-End & Back-End Developer Specializations** (1.5 months)<br>
+React.js, JavaScript, APIs and UI/UX, with capstone projects including a restaurant table booking app
 
 ---
 
 ## 🎓 <b><i>Education</i></b>
 
-### B.Tech — Computer Science & Engineering
+**B.Tech in Computer Science & Engineering**, GLA University, Mathura<br>
+2023 – 2027 (expected) • CPI: 6.73
 
-**GLA University, Mathura**  
-**2023 – 2027**  
-**Currently in 7th Semester**  
-**CPI: 6.73**
-
-### Intermediate — CBSE
-
-**Little Flower School**  
-**2023**  
-**62%**
-
-### High School — CBSE
-
-**Little Flower School**  
-**2021**  
-**87.2%**
+**Little Flower School, GIDA, Gorakhpur (CBSE)**, 2021 – 2023<br>
+Intermediate (2023): 62% • High School (2021): 87.2%
 
 ---
 
-## 📚 <b><i>Industry-Oriented Training</i></b>
+## 📜 <b><i>Certifications & Achievements</i></b>
 
-### Meta Front-End & Back-End Developer Specializations
-
-Completed industry-oriented training covering frontend development,
-backend development, APIs, UI/UX principles, practical software
-development workflows and hands-on capstone projects.
-
-Areas covered include:
-
-- Frontend Development
-- React
-- JavaScript
-- Backend Development
-- APIs
-- Database fundamentals
-- Version Control
-- UI/UX principles
-- Capstone Project Development
-
----
-
-## 📜 <b><i>Certifications</i></b>
-
-Some of my certifications and learning credentials include:
-
-- Meta Front-End Developer Professional Certificate
-- Meta Back-End Developer Professional Certificate
-- Google AI Essentials
-- Google Cybersecurity
-- Oracle AI Foundations
-- Oracle Data Platform Foundations
-- GUVI-HCL Generative AI Industry Connect
-- NPTEL — Management Information System
-- NPTEL — E-Business
-- NPTEL — Introduction to Environmental Engineering and Science
-- UC Irvine — Career Success
-- Foundations of Modern AI — Cognizant Skillspring
-- Frontend React Engineer [101-BASIC] — Cognizant Skillspring
-- Fundamentals of Generative AI — Cognizant Skillspring
-- Generative AI — For Nontechnical Users — Cognizant Skillspring
-- GitHub Copilot Fundamentals Virtual Training — Cognizant Skillspring
-- Introduction to Agentic AI — Cognizant Skillspring
-- ITPM — Introduction to Agile [101-BASICS] — Cognizant Skillspring
-- Prompt Engineering Foundation — Cognizant Skillspring
-- Selenium Interactive Course [101-BASIC] — Cognizant Skillspring
-
----
-
-## 🏆 <b><i>Hackathons & Activities</i></b>
-
-### GenAI Exchange / Hack2Skill
-
-**Team Neurix**
-
-Worked on **CareerPath AI**, an AI-powered career guidance platform
-using Google Gemini.
-
-### Odoo Hackathon 2026
-
-Built **TransitOps AI**, a smart transport and fleet-operations platform.
-
-### College Activities
-
-Participated in multiple hackathons, college events and volunteering
-activities, developing teamwork, communication, collaboration and
-practical problem-solving experience.
-
-> Participated in hackathons and technical activities without claiming
-> wins or finalist placements unless explicitly stated.
-
----
-
-## 💡 <b><i>Strengths</i></b>
-
-- Problem Solving
-- Teamwork
-- Communication
-- Adaptability
-- Continuous Learning
-- Practical Project Building
-- AI-Assisted Development
-- Collaborative Development
+- **Hackathon participant:** Odoo Hackathon 2026 (TransitOps) and GenAI Exchange by Hack2Skill (CareerPath AI)
+- **Meta:** Front-End and Back-End Developer
+- **Oracle:** AI Foundations and Data Platform
+- **GUVI–HCL:** Generative AI
+- **Google Cloud:** TF, Kubernetes, AI Essentials
+- **Cybersecurity:** Google Cybersecurity, NYU Cybersecurity
+- **Cognizant Skillspring:** Agentic AI, Prompt Engineering, GitHub Copilot, Selenium, Agile
 
 ---
 
@@ -457,7 +227,7 @@ practical problem-solving experience.
 
 <p align="center">
   <img
-    src="https://github-readme-streak-stats.herokuapp.com/?user=thevibingteen&theme=tokyonight"
+    src="https://streak-stats.demolab.com/?user=thevibingteen&theme=tokyonight"
     height="170"
     alt="GitHub Streak"
   />
@@ -557,14 +327,6 @@ practical problem-solving experience.
   </a>
 
 </p>
-
----
-
-## 📫 <b><i>Contact</i></b>
-
-**Availability:** Immediate
-
-**Status:** Fresher • Open to Internships & Entry-Level Opportunities
 
 ---
 
